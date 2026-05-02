@@ -1,0 +1,9 @@
+psignup feature for user
+login
+user can chagne and view prfile
+see list of candidate 
+user can vote only one time
+route to see candidate live vote count 
+one dmin role who manage the election candidtes but cant vote
+user only login with adaar and password
+data must have unique id proofe adhar card number
